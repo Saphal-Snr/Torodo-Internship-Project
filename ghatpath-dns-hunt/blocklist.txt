@@ -1,0 +1,87 @@
+# Recommended blocks at both resolvers for Task 3 (16-22 Nov 2026 hunt).
+# Priority resolving/infrastructure/precursor domains: cdn-mirror-sync.example,
+# cloudsync-backup.example, ghatpaht-refunds.example, invoice-viewer-pro.example,
+# quickfile-share.example, and the three resolving DGA domains
+# bzd4oepvbncride.example, vxecauqwrzert.example, ijskfrgluefp.example.
+# The remaining entries are every other DGA registered domain observed in the
+# HQ-LT-ACC07 bursts this week (mostly NXDOMAIN); future DGA names will differ,
+# so keep detection rule H2 in detections.md running daily.
+ajckcztlprcarl.example
+amflqgxgsaafsj.example
+anxmcvfhdbvqrbr.example
+azjssjtutnnhczn.example
+bzd4oepvbncride.example
+cdn-mirror-sync.example
+cloudsync-backup.example
+ddloenjzhfiozs.example
+devaqdmilce.example
+doqswhjgwrot.example
+dtblqdjhinw.example
+eaiaxblhltio.example
+ebrltdsvsrzpp.example
+ekcuq9lerjbjpgdz.example
+eshcsfjjfpnhpt.example
+esomujhckdgitea.example
+ezehrfpnsdpksxb.example
+ezlre6wnpgdd.example
+fuxlobhgdsvgt.example
+fuzplgzujag.example
+gareqasmlmnwtls.example
+ghatpaht-refunds.example
+gnato5qsmikx.example
+gprgqrvrmuxvto.example
+hblqeuvlerkkvobr.example
+hosgzbqqjpfzpirk.example
+ibnhpufcrcvhm.example
+iihmpflxedrovfq.example
+ijskfrgluefp.example
+imvucmqrtigfetsc.example
+invoice-viewer-pro.example
+iqhzritbkfesv.example
+irhsmwxeugo.example
+irqiftkuvnioterh.example
+ivozet6emsagalu.example
+jbjcruekcluqhe.example
+jobviuesics.example
+johfcfktastkop.example
+juxuccrneouxh.example
+jxqmfgqcibr.example
+kfak4nhnjarcep.example
+kqkqosvgarnnxe.example
+kskchmkhhakodbzb.example
+kupiurjmkqll.example
+kxjuaoodkdl.example
+lgcfovcamfhofw.example
+lsfnmoc0pmwh.example
+maqtuvfcoaxjlags.example
+mcnfhglguoswtdev.example
+mnphtovjzvti.example
+mugqkql1sziau.example
+ogewnnwofpdm.example
+osfmeclwndidltq.example
+owxmpckcsbitiiv.example
+pcaondezntg.example
+pdfgwqrwnuuskes.example
+pjivlqwtwgd.example
+ppivcpzfwlmto.example
+qepnokolloo.example
+qnmmgeacf7ruxsax.example
+qoou7vjnqqlieoja.example
+quickfile-share.example
+rax7pioonbqvxn.example
+rdbv1scegrdr.example
+rfvpwznqiagbjxbi.example
+rwwgmujvudhnr.example
+rzieucpievtj.example
+sjhcmtekfsthzrs.example
+tzzzhcqgerhai.example
+ubwp1bfzllgdht.example
+ugsxpixouszp.example
+vebmvffuelmxrwu.example
+vngpmjacevtwqo.example
+vxecauqwrzert.example
+wbgodrmbiuzjtk.example
+wlt9bdzpmpe.example
+wtwbqnwfdoedjtmx.example
+wzuitwzqincull.example
+zomdgnibakacd.example

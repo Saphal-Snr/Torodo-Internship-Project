@@ -1,0 +1,217 @@
+== LOAD REPORT ==
+hq: file=dns-hq.jsonl.gz raw=82834 exact_duplicates_removed=0 parsed=82834 damaged=0 unattributed=0
+depot: file=dns-depots.log.gz raw=37830 exact_duplicates_removed=57 parsed=37771 damaged=2 unattributed=0
+total deduped records: 120605
+window IST: 2026-11-16 00:00:07 .. 2026-11-22 23:59:48
+
+== TOP 20 REGISTERED DOMAINS (all logs) ==
+  24650  ghatpath.example                 hosts=43 known=True top=[('PUN-KSK-01', 1554), ('GOA-KSK-01', 1554)]
+  21992  gcl.internal                     hosts=79 known=True top=[('HQ-SRV-BKG02', 1223), ('HQ-SRV-BKG01', 1178)]
+  17479  fastcdn.example                  hosts=66 known=True top=[('HQ-LT-IT18', 440), ('HQ-LT-FIN16', 402)]
+  10326  avshield.example                 hosts=66 known=True top=[('GOA-CTR-01', 272), ('BGM-CTR-01', 269)]
+   8642  officecloud.example              hosts=54 known=True top=[('HQ-CC-03', 283), ('HQ-CC-10', 278)]
+   4232  jobsbatmya360.example            hosts=66 known=False top=[('HQ-LT-IT18', 120), ('HQ-LT-OPE04', 118)]
+   3705  typeface.example                 hosts=66 known=True top=[('HQ-LT-IT18', 88), ('HQ-LT-OPE05', 88)]
+   2000  gaonportal.example               hosts=66 known=False top=[('HQ-LT-IT19', 60), ('HQ-LT-IT18', 59)]
+   1564  osvendor.example                 hosts=66 known=True top=[('BGM-CTR-02', 35), ('PUN-CTR-03', 35)]
+   1562  cdn-mirror-sync.example          hosts=1 known=False top=[('BGM-CTR-02', 1562)]
+   1549  browsercorp.example              hosts=66 known=True top=[('BGM-CTR-01', 46), ('HQ-CC-01', 43)]
+   1456  camvault.example                 hosts=4 known=True top=[('KLP-NVR-01', 364), ('PUN-NVR-01', 364)]
+   1351  hoteltools.example               hosts=66 known=False top=[('HQ-LT-OPE04', 37), ('HQ-LT-OPE26', 34)]
+   1115  osupdates.example                hosts=72 known=True top=[('HQ-SRV-DC01', 157), ('HQ-SRV-BKG01', 42)]
+   1063  cloudsync-backup.example         hosts=1 known=False top=[('HQ-SRV-RPT01', 1063)]
+    991  lodgestore.example               hosts=65 known=False top=[('HQ-LT-ACC03', 34), ('HQ-LT-MAR12', 33)]
+    782  rasoi-club.example               hosts=66 known=False top=[('HQ-LT-ACC02', 26), ('HQ-LT-OPE05', 22)]
+    744  sahyapay.example                 hosts=2 known=False top=[('HQ-SRV-BKG01', 388), ('HQ-SRV-BKG02', 356)]
+    661  yogakatta.example                hosts=66 known=False top=[('HQ-LT-OPE21', 26), ('HQ-LT-SEC20', 22)]
+    600  paysetu.example                  hosts=2 known=True top=[('HQ-SRV-BKG01', 310), ('HQ-SRV-BKG02', 290)]
+
+== TOP 15 HOSTNAMES ==
+   3123  BGM-CTR-02
+   2812  HQ-LT-ACC07
+   2121  HQ-CC-11
+   2118  HQ-SRV-BKG01
+   2108  HQ-SRV-BKG02
+   2060  HQ-CC-20
+   2035  HQ-CC-17
+   2021  HQ-CC-13
+   1995  HQ-CC-08
+   1994  HQ-CC-02
+   1991  HQ-CC-10
+   1990  HQ-CC-18
+   1987  HQ-CC-19
+   1986  HQ-CC-07
+   1985  HQ-CC-06
+
+== TOP UNKNOWN DOMAINS (known_services.csv removed) ==
+   4232  jobsbatmya360.example            hosts=66 [('HQ-LT-IT18', 120), ('HQ-LT-OPE04', 118)]
+   2000  gaonportal.example               hosts=66 [('HQ-LT-IT19', 60), ('HQ-LT-IT18', 59)]
+   1562  cdn-mirror-sync.example          hosts=1 [('BGM-CTR-02', 1562)]
+   1351  hoteltools.example               hosts=66 [('HQ-LT-OPE04', 37), ('HQ-LT-OPE26', 34)]
+   1063  cloudsync-backup.example         hosts=1 [('HQ-SRV-RPT01', 1063)]
+    991  lodgestore.example               hosts=65 [('HQ-LT-ACC03', 34), ('HQ-LT-MAR12', 33)]
+    782  rasoi-club.example               hosts=66 [('HQ-LT-ACC02', 26), ('HQ-LT-OPE05', 22)]
+    744  sahyapay.example                 hosts=2 [('HQ-SRV-BKG01', 388), ('HQ-SRV-BKG02', 356)]
+    661  yogakatta.example                hosts=66 [('HQ-LT-OPE21', 26), ('HQ-LT-SEC20', 22)]
+    535  tax-world.example                hosts=65 [('HQ-LT-OPE05', 26), ('HQ-CC-16', 18)]
+    490  print-duniya.example             hosts=65 [('HQ-CC-14', 21), ('HQ-LT-ACC03', 19)]
+    403  pravasinfo.example               hosts=63 [('HQ-LT-REF23', 13), ('HQ-CC-02', 12)]
+    388  metrohub.example                 hosts=64 [('HQ-LT-FLE25', 17), ('HQ-LT-OPE26', 14)]
+    328  dieselduniya.example             hosts=63 [('HQ-LT-ACC03', 15), ('HQ-LT-IT18', 14)]
+    320  pravas-today.example             hosts=61 [('HQ-LT-SEC20', 14), ('HQ-LT-ACC02', 13)]
+    311  bankkattamh.example              hosts=64 [('HQ-LT-OPE21', 13), ('HQ-LT-FIN16', 12)]
+    251  recipeduniya.example             hosts=58 [('HQ-LT-HR10', 13), ('HQ-LT-MAN14', 12)]
+    243  jobs-bazar.example               hosts=56 [('HQ-LT-HR11', 11), ('HQ-LT-OPE04', 8)]
+    231  phone-net.example                hosts=60 [('HQ-LT-REF22', 10), ('HQ-CC-02', 10)]
+    215  fitnessguide.example             hosts=54 [('HQ-LT-IT18', 12), ('HQ-CC-17', 10)]
+
+== H1 CANDIDATES: host+domain repeated >=100x (median gap, spread) ==
+n= 1562 BGM-CTR-02       cdn-mirror-sync.example          qnames=1 median_gap=297.1 cv=0.092 active_hours=24 2026-11-17 14:25:07..2026-11-22 23:59:12 known=False
+n= 1554 PUN-KSK-01       ghatpath.example                 qnames=1 median_gap=300.0 cv=4.094 active_hours=19 2026-11-16 05:00:00..2026-11-22 23:25:00 known=True
+n= 1554 KLP-KSK-01       ghatpath.example                 qnames=1 median_gap=300.0 cv=4.094 active_hours=19 2026-11-16 05:00:00..2026-11-22 23:25:00 known=True
+n= 1554 GOA-KSK-01       ghatpath.example                 qnames=1 median_gap=300.0 cv=4.094 active_hours=19 2026-11-16 05:00:00..2026-11-22 23:25:00 known=True
+n= 1554 BGM-KSK-01       ghatpath.example                 qnames=1 median_gap=300.0 cv=4.094 active_hours=19 2026-11-16 05:00:00..2026-11-22 23:25:00 known=True
+n= 1223 HQ-SRV-BKG02     gcl.internal                     qnames=2 median_gap=336.3 cv=1.485 active_hours=24 2026-11-16 00:00:43..2026-11-22 23:59:48 known=True
+n= 1178 HQ-SRV-BKG01     gcl.internal                     qnames=2 median_gap=364.5 cv=1.368 active_hours=24 2026-11-16 00:00:07..2026-11-22 23:58:34 known=True
+n= 1063 HQ-SRV-RPT01     cloudsync-backup.example         qnames=1041 median_gap=4.7 cv=0.245 active_hours=2 2026-11-21 01:11:41..2026-11-21 02:35:17 known=False
+n=  672 PUN-PRN-01       gcl.internal                     qnames=1 median_gap=900.0 cv=0.021 active_hours=24 2026-11-16 00:09:37..2026-11-22 23:54:12 known=True
+n=  672 KLP-PRN-01       gcl.internal                     qnames=1 median_gap=900.1 cv=0.028 active_hours=24 2026-11-16 00:06:07..2026-11-22 23:51:51 known=True
+n=  672 GOA-PRN-01       gcl.internal                     qnames=1 median_gap=899.6 cv=0.041 active_hours=24 2026-11-16 00:02:12..2026-11-22 23:49:23 known=True
+n=  672 BGM-PRN-01       gcl.internal                     qnames=1 median_gap=900.1 cv=0.052 active_hours=24 2026-11-16 00:10:33..2026-11-22 23:49:32 known=True
+n=  670 HQ-PRN-03        gcl.internal                     qnames=1 median_gap=899.9 cv=0.089 active_hours=24 2026-11-16 00:01:03..2026-11-22 23:45:14 known=True
+n=  670 HQ-PRN-02        gcl.internal                     qnames=1 median_gap=900.0 cv=0.088 active_hours=24 2026-11-16 00:06:38..2026-11-22 23:56:59 known=True
+n=  670 HQ-PRN-01        gcl.internal                     qnames=1 median_gap=900.1 cv=0.085 active_hours=24 2026-11-16 00:14:48..2026-11-22 23:49:06 known=True
+n=  624 GOA-CTR-03       ghatpath.example                 qnames=3 median_gap=403.6 cv=4.322 active_hours=24 2026-11-16 01:01:45..2026-11-22 23:28:55 known=True
+n=  608 KLP-CTR-01       ghatpath.example                 qnames=3 median_gap=317.1 cv=5.601 active_hours=24 2026-11-16 00:31:38..2026-11-22 21:56:59 known=True
+n=  601 HQ-CC-06         ghatpath.example                 qnames=3 median_gap=271.4 cv=11.174 active_hours=18 2026-11-16 07:09:05..2026-11-22 23:03:25 known=True
+n=  598 KLP-CTR-03       ghatpath.example                 qnames=3 median_gap=371.4 cv=5.068 active_hours=24 2026-11-16 01:16:20..2026-11-22 22:58:29 known=True
+n=  587 GOA-CTR-02       ghatpath.example                 qnames=3 median_gap=360.5 cv=5.991 active_hours=24 2026-11-16 00:39:42..2026-11-22 22:45:16 known=True
+n=  581 KLP-CTR-02       ghatpath.example                 qnames=3 median_gap=435.9 cv=4.252 active_hours=24 2026-11-16 00:05:11..2026-11-22 22:46:54 known=True
+n=  576 PUN-CTR-02       ghatpath.example                 qnames=3 median_gap=312.3 cv=6.795 active_hours=24 2026-11-16 00:51:07..2026-11-22 22:56:46 known=True
+n=  575 GOA-CTR-01       ghatpath.example                 qnames=3 median_gap=359.5 cv=5.963 active_hours=23 2026-11-16 00:36:50..2026-11-22 22:38:58 known=True
+n=  574 PUN-CTR-01       ghatpath.example                 qnames=3 median_gap=406.8 cv=5.701 active_hours=24 2026-11-16 00:20:10..2026-11-22 23:16:16 known=True
+n=  574 HQ-SRV-FILE01    vaultbox.example                 qnames=1 median_gap=206.4 cv=7.244 active_hours=24 2026-11-16 00:05:01..2026-11-22 23:05:02 known=True
+n=  573 BGM-CTR-02       ghatpath.example                 qnames=3 median_gap=411.9 cv=4.953 active_hours=24 2026-11-16 02:47:00..2026-11-22 23:20:19 known=True
+n=  558 HQ-CC-20         ghatpath.example                 qnames=3 median_gap=306.1 cv=10.404 active_hours=18 2026-11-16 07:06:22..2026-11-22 22:58:51 known=True
+n=  550 BGM-CTR-03       ghatpath.example                 qnames=3 median_gap=397.9 cv=5.416 active_hours=24 2026-11-16 01:38:15..2026-11-22 22:24:43 known=True
+n=  542 PUN-CTR-03       ghatpath.example                 qnames=3 median_gap=398.2 cv=5.693 active_hours=24 2026-11-16 06:22:02..2026-11-22 23:15:32 known=True
+n=  540 HQ-CC-18         ghatpath.example                 qnames=3 median_gap=329.7 cv=10.148 active_hours=18 2026-11-16 07:12:29..2026-11-22 22:59:01 known=True
+
+== H2 CANDIDATES: NXDOMAIN bursts per host per 10-min bucket ==
+distinct_nx=  32 queries=  32 HQ-LT-ACC07      bucket_IST=2026-11-20 14:40:00 regs=32
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 18:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 18:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 17:40:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 17:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 17:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 16:40:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 16:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 16:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 15:40:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 15:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 15:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 14:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 14:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 13:40:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 13:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 13:00:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 12:40:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 12:20:00 regs=31
+distinct_nx=  31 queries=  31 HQ-LT-ACC07      bucket_IST=2026-11-20 12:00:00 regs=31
+NXDOMAIN by host+reg (top):
+    672 GOA-PRN-01       gcl.internal                     distinct_nx_qnames=1
+    672 KLP-PRN-01       gcl.internal                     distinct_nx_qnames=1
+    672 PUN-PRN-01       gcl.internal                     distinct_nx_qnames=1
+    672 BGM-PRN-01       gcl.internal                     distinct_nx_qnames=1
+    670 HQ-PRN-03        gcl.internal                     distinct_nx_qnames=1
+    670 HQ-PRN-02        gcl.internal                     distinct_nx_qnames=1
+    670 HQ-PRN-01        gcl.internal                     distinct_nx_qnames=1
+     27 HQ-LT-ACC07      ppivcpzfwlmto.example            distinct_nx_qnames=1
+     27 HQ-LT-ACC07      mugqkql1sziau.example            distinct_nx_qnames=1
+     27 HQ-LT-ACC07      esomujhckdgitea.example          distinct_nx_qnames=1
+     27 HQ-LT-ACC07      pdfgwqrwnuuskes.example          distinct_nx_qnames=1
+     27 HQ-LT-ACC07      irhsmwxeugo.example              distinct_nx_qnames=1
+     27 HQ-LT-ACC07      ezehrfpnsdpksxb.example          distinct_nx_qnames=1
+     27 HQ-LT-ACC07      kfak4nhnjarcep.example           distinct_nx_qnames=1
+     27 HQ-LT-ACC07      gnato5qsmikx.example             distinct_nx_qnames=1
+
+== H3 CANDIDATES: host+registered domain with long/unique sub-names ==
+distinct= 1041 max_qname_len=151 max_label= 56 TXT=1062 n= 1063 HQ-SRV-RPT01     cloudsync-backup.example         known=False
+distinct=  282 max_qname_len= 28 max_label=  8 TXT=   0 n=  440 HQ-LT-IT18       fastcdn.example                  known=True
+distinct=  258 max_qname_len= 28 max_label=  8 TXT=   0 n=  384 HQ-LT-OPE21      fastcdn.example                  known=True
+distinct=  255 max_qname_len= 28 max_label=  8 TXT=   0 n=  402 HQ-LT-FIN16      fastcdn.example                  known=True
+distinct=  253 max_qname_len= 28 max_label=  8 TXT=   0 n=  380 HQ-LT-OPE05      fastcdn.example                  known=True
+distinct=  250 max_qname_len= 53 max_label= 32 TXT= 249 n=  269 BGM-CTR-01       avshield.example                 known=True
+distinct=  239 max_qname_len= 53 max_label= 32 TXT= 238 n=  261 BGM-CTR-02       avshield.example                 known=True
+distinct=  238 max_qname_len= 53 max_label= 32 TXT= 237 n=  253 KLP-CTR-01       avshield.example                 known=True
+distinct=  238 max_qname_len= 28 max_label=  8 TXT=   0 n=  391 HQ-LT-OPE26      fastcdn.example                  known=True
+distinct=  238 max_qname_len= 28 max_label=  8 TXT=   0 n=  389 HQ-LT-MAR24      fastcdn.example                  known=True
+distinct=  238 max_qname_len= 28 max_label=  8 TXT=   0 n=  381 HQ-LT-SEC20      fastcdn.example                  known=True
+distinct=  238 max_qname_len= 28 max_label=  8 TXT=   0 n=  374 HQ-LT-OPE04      fastcdn.example                  known=True
+distinct=  236 max_qname_len= 53 max_label= 32 TXT= 235 n=  258 KLP-CTR-03       avshield.example                 known=True
+distinct=  235 max_qname_len= 53 max_label= 32 TXT= 234 n=  272 GOA-CTR-01       avshield.example                 known=True
+distinct=  235 max_qname_len= 53 max_label= 32 TXT= 234 n=  255 PUN-CTR-01       avshield.example                 known=True
+distinct=  234 max_qname_len= 53 max_label= 32 TXT= 233 n=  264 PUN-CTR-02       avshield.example                 known=True
+distinct=  229 max_qname_len= 53 max_label= 32 TXT= 228 n=  261 PUN-CTR-03       avshield.example                 known=True
+distinct=  227 max_qname_len= 28 max_label=  8 TXT=   0 n=  349 HQ-LT-FLE25      fastcdn.example                  known=True
+distinct=  224 max_qname_len= 28 max_label=  8 TXT=   0 n=  376 HQ-LT-HR10       fastcdn.example                  known=True
+distinct=  224 max_qname_len= 28 max_label=  8 TXT=   0 n=  355 HQ-LT-MAR12      fastcdn.example                  known=True
+distinct=  224 max_qname_len= 28 max_label=  8 TXT=   0 n=  338 HQ-LT-MAN14      fastcdn.example                  known=True
+distinct=  222 max_qname_len= 53 max_label= 32 TXT= 221 n=  259 KLP-CTR-02       avshield.example                 known=True
+distinct=  222 max_qname_len= 53 max_label= 32 TXT= 221 n=  246 GOA-CTR-02       avshield.example                 known=True
+distinct=  218 max_qname_len= 28 max_label=  8 TXT=   0 n=  324 HQ-LT-IT19       fastcdn.example                  known=True
+distinct=  217 max_qname_len= 53 max_label= 32 TXT= 216 n=  251 HQ-CC-01         avshield.example                 known=True
+
+== H4 CANDIDATES: registered domains seen by exactly ONE host ==
+n= 1562 cdn-mirror-sync.example            host=BGM-CTR-02       2026-11-17 14:25:07..2026-11-22 23:59:12 known=False
+n= 1063 cloudsync-backup.example           host=HQ-SRV-RPT01     2026-11-21 01:11:41..2026-11-21 02:35:17 known=False
+n=  574 vaultbox.example                   host=HQ-SRV-FILE01    2026-11-16 00:05:01..2026-11-22 23:05:02 known=True
+n=  192 mapsource.example                  host=HQ-LT-ROU06      2026-11-16 10:07:37..2026-11-20 19:26:44 known=True
+n=  120 certauthority.example              host=HQ-SRV-DC01      2026-11-16 00:30:06..2026-11-22 23:37:10 known=True
+n=   27 wlt9bdzpmpe.example                host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   27 vxecauqwrzert.example              host=HQ-LT-ACC07      2026-11-20 09:49:04..2026-11-20 18:28:19 known=False
+n=   27 vngpmjacevtwqo.example             host=HQ-LT-ACC07      2026-11-20 09:49:04..2026-11-20 18:28:18 known=False
+n=   27 vebmvffuelmxrwu.example            host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 rzieucpievtj.example               host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   27 rwwgmujvudhnr.example              host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 rax7pioonbqvxn.example             host=HQ-LT-ACC07      2026-11-20 09:49:04..2026-11-20 18:28:19 known=False
+n=   27 ppivcpzfwlmto.example              host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 pdfgwqrwnuuskes.example            host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 pcaondezntg.example                host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:16 known=False
+n=   27 mugqkql1sziau.example              host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 mnphtovjzvti.example               host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   27 lsfnmoc0pmwh.example               host=HQ-LT-ACC07      2026-11-20 09:49:04..2026-11-20 18:28:19 known=False
+n=   27 kupiurjmkqll.example               host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:17 known=False
+n=   27 kfak4nhnjarcep.example             host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 juxuccrneouxh.example              host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   27 johfcfktastkop.example             host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 jobviuesics.example                host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 ivozet6emsagalu.example            host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 irqiftkuvnioterh.example           host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 irhsmwxeugo.example                host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 iqhzritbkfesv.example              host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   27 imvucmqrtigfetsc.example           host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:17 known=False
+n=   27 hosgzbqqjpfzpirk.example           host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:16 known=False
+n=   27 gnato5qsmikx.example               host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:16 known=False
+n=   27 fuzplgzujag.example                host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:16 known=False
+n=   27 ezlre6wnpgdd.example               host=HQ-LT-ACC07      2026-11-20 09:49:02..2026-11-20 18:28:18 known=False
+n=   27 ezehrfpnsdpksxb.example            host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 esomujhckdgitea.example            host=HQ-LT-ACC07      2026-11-20 09:49:00..2026-11-20 18:28:15 known=False
+n=   27 eshcsfjjfpnhpt.example             host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:16 known=False
+n=   27 amflqgxgsaafsj.example             host=HQ-LT-ACC07      2026-11-20 09:49:01..2026-11-20 18:28:16 known=False
+n=   27 ajckcztlprcarl.example             host=HQ-LT-ACC07      2026-11-20 09:49:03..2026-11-20 18:28:18 known=False
+n=   25 zomdgnibakacd.example              host=HQ-LT-ACC07      2026-11-19 10:02:05..2026-11-19 18:01:49 known=False
+n=   25 wzuitwzqincull.example             host=HQ-LT-ACC07      2026-11-19 10:02:03..2026-11-19 18:01:48 known=False
+n=   25 wtwbqnwfdoedjtmx.example           host=HQ-LT-ACC07      2026-11-19 10:02:03..2026-11-19 18:01:48 known=False
+
+== LOG GAPS: largest gaps between consecutive queries (all records) ==
+gap_s=302  2026-11-21 04:27:57 -> 2026-11-21 04:33:00
+gap_s=264  2026-11-20 23:36:57 -> 2026-11-20 23:41:21
+gap_s=263  2026-11-20 02:21:06 -> 2026-11-20 02:25:29
+gap_s=232  2026-11-20 01:07:03 -> 2026-11-20 01:10:54
+gap_s=223  2026-11-18 23:55:08 -> 2026-11-18 23:58:51
+gap_s=223  2026-11-21 23:28:43 -> 2026-11-21 23:32:26
+gap_s=221  2026-11-17 03:25:16 -> 2026-11-17 03:28:57
+gap_s=220  2026-11-16 02:55:43 -> 2026-11-16 02:59:22
+gap_s=212  2026-11-17 04:54:56 -> 2026-11-17 04:58:28
+gap_s=207  2026-11-17 00:38:06 -> 2026-11-17 00:41:33
