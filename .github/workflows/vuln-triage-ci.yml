@@ -1,0 +1,41 @@
+# Create this file in GitHub at the REPO ROOT of Torodo-Internship-Project
+# with exactly this path:  .github/workflows/vuln-triage-ci.yml
+# (In the GitHub web UI: Add file -> Create new file -> type that path ->
+#  paste this whole content -> Commit changes.)
+name: vuln-triage
+
+on:
+  push:
+    paths:
+      - "ghatpath-vuln-triage/**"
+      - ".github/workflows/vuln-triage-ci.yml"
+  pull_request:
+    paths:
+      - "ghatpath-vuln-triage/**"
+      - ".github/workflows/vuln-triage-ci.yml"
+
+jobs:
+  test-and-check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ghatpath-vuln-triage
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run the pipeline
+        run: python triage.py --kit . --out out
+
+      - name: Shape and consistency checks
+        run: python tools/check_outputs.py --out out --kit .
+
+      - name: Committed outputs are up to date
+        working-directory: ${{ github.workspace }}
+        run: git diff --exit-code -- ghatpath-vuln-triage/out/
