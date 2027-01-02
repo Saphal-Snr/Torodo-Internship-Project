@@ -25,17 +25,21 @@ python tools/check_outputs.py --out out --kit .
 Outputs: `out/findings.csv`, `out/tickets_to_close.csv`, `out/upgrade_plan.csv`,
 `out/summary.json`. If you delete `out/` and rerun, the regenerated files are identical.
 
-**GitHub Actions:** push this folder as the root of a public repository named
-`ghatpath-vuln-triage` (so `.github/workflows/ci.yml` is at the repo root). Latest
-workflow run: https://github.com/Saphal-Snr/ghatpath-vuln-triage/actions
+**GitHub Actions:** this folder lives inside the `Torodo-Internship-Project`
+repository, so the workflow file is at that repo’s root —
+`.github/workflows/vuln-triage-ci.yml` — and it runs with its working directory
+set to this `ghatpath-vuln-triage` folder. Actions tab (filter by the
+“vuln-triage” workflow):
+https://github.com/Saphal-Snr/Torodo-Internship-Project/actions
 The workflow runs the unit tests, the pipeline, the checker and an “outputs up to date”
-step (`git diff --exit-code -- out/`), so always rerun the pipeline and commit `out/`
-together with code changes.
+step (`git diff --exit-code -- ghatpath-vuln-triage/out/`), so always rerun the pipeline
+and commit `out/` together with code changes. A standalone copy of the workflow for a
+root-level checkout is kept at `.github/workflows/ci.yml` inside this folder.
 
 ## Deliverables
 
 - `vulntriage/` + `triage.py` + `tests/` — finished tool; 16 starter tests (unweakened) + 24 new tests in `tests/test_pipeline.py`.
-- `.github/workflows/ci.yml` — CI (tests → pipeline → checker → outputs-up-to-date).
+- Repo-root `.github/workflows/vuln-triage-ci.yml` — CI (tests → pipeline → checker → outputs-up-to-date), working directory `ghatpath-vuln-triage/` (standalone copy: `.github/workflows/ci.yml` in this folder).
 - `out/` — `findings.csv` (105 rows), `tickets_to_close.csv` (4 rows), `upgrade_plan.csv` (93 rows), `summary.json`.
 - `REMEDIATION-PLAN.md` — P1s first, then per owner team grouped by upgrade, with targets and due dates.
 - `EXEC-SUMMARY.md` — one page for the managing director (280 words, no vectors/purls).

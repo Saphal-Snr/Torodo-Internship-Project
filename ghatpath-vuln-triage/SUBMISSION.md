@@ -53,6 +53,7 @@
   `out/summary.json`; checker `python tools/check_outputs.py --out out --kit .` →
   **17 PASS, 0 FAIL** (pasted in README).
 - Plans: `REMEDIATION-PLAN.md`, `EXEC-SUMMARY.md`, `DESIGN.md` (starter bugs + catching
-  tests), and a working GitHub Actions workflow (`.github/workflows/ci.yml`).
+  tests), and a working GitHub Actions workflow at the repo root
+  (`.github/workflows/vuln-triage-ci.yml`, working directory `ghatpath-vuln-triage/`).
 - Submit ONE public GitHub link to this repository, titled **“Task 4: SBOM Vulnerability
   Triage Tool”** (the H1 of the README).
